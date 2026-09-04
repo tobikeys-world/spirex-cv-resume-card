@@ -1,0 +1,184 @@
+/* ===== General Reset ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ===== Body ===== */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    color: #222;
+    line-height: 1.6;
+    padding: 30px 15px;
+}
+
+
+/* ===== Resume Container ===== */
+
+.resume-container {
+    max-width: 850px;
+    margin: auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ===== Header ===== */
+
+.resume-header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.header-info h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.header-info h2 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+
+/* ===== Sections ===== */
+
+section {
+    margin-top: 30px;
+}
+
+section h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+
+/* ===== Contact ===== */
+
+.contact-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contact-details a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+
+
+/* ===== Skills ===== */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background: #f1f5f9;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+
+/* ===== Resume Items ===== */
+
+.resume-item {
+    margin-bottom: 20px;
+}
+
+.resume-item h4 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.resume-item p {
+    margin-bottom: 8px;
+}
+
+.resume-item a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* ===== Print Button ===== */
+
+.button-container {
+    text-align: center;
+    margin-top: 35px;
+}
+
+#print-button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+/* ===== Mobile Responsiveness ===== */
+
+@media (max-width: 600px) {
+
+    .resume-container {
+        padding: 25px 20px;
+    }
+
+    .resume-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-info h1 {
+        font-size: 26px;
+    }
+
+    .contact-details {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .resume-container {
+        box-shadow: none;
+        padding: 0;
+        max-width: 100%;
+    }
+
+    .button-container {
+        display: none;
+    }
+}
